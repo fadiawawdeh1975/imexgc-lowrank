@@ -1,0 +1,7 @@
+full 205.41
+deim 1 6 time 11.87 relerr 1.836e-04 nevals 2.46e+07 rankW max 17 aug max 27
+deim 1 9 time 18.88 relerr 1.635e-04 nevals 3.69e+07 rankW max 19 aug max 34
+deim 2 6 time 19.52 relerr 4.452e-06 nevals 4.92e+07 rankW max 20 aug max 35
+deim 2 9 time 30.98 relerr 5.231e-07 nevals 7.37e+07 rankW max 23 aug max 41
+orth 1 6 time 35.63 relerr 4.486e-06 nevals 2.10e+09 rankW max 16 aug max 27
+orth 1 9 time 41.63 relerr 2.742e-06 nevals 2.10e+09 rankW max 18 aug max 35

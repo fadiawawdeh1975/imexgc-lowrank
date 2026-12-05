@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "IMEX-GC: enlarged interpolation bases for implicit-explicit dynamical low-rank integration"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+authors:
+  - family-names: Awawdeh
+    given-names: Fadi
+    affiliation: "Department of Mathematics, The Hashemite University, Zarqa, Jordan"
+    email: awawdeh@hu.edu.jo
+preferred-citation:
+  type: article
+  title: "Enlarged interpolation bases for implicit-explicit dynamical low-rank integration of stiff nonlinear and kinetic equations"
+  authors:
+    - family-names: Awawdeh
+      given-names: Fadi
+  year: 2026
+  notes: "Preprint"

@@ -1,0 +1,1 @@
+{'T': 0.5, 'buc_dt': 2.4e-06, 'buc_steps': 208333, 'buc_time': 260.3687355518341, 'buc_extrap': False, 'buc_err': 0.034699232284471845, 'buc_drift': 0.007916857170630398, 'buc_rank': 8, 'imex_dt': 0.005, 'imex_steps': 100, 'imex_time': 0.9205772876739502, 'imex_err': 3.2725010198056325e-06, 'imex_drift': 8.665714558247342e-08, 'imex_rank': 11}

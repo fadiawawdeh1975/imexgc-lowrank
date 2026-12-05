@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imexgc"
+version = "1.0.0"
+description = "Implicit-explicit dynamical low-rank integration with enlarged interpolation bases (IMEX-GC)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Fadi Awawdeh", email = "awawdeh@hu.edu.jo"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["imexgc"]
