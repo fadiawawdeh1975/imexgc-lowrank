@@ -1,5 +1,7 @@
 # IMEX-GC: enlarged interpolation bases for implicit–explicit dynamical low-rank integration
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24867020.svg)](https://doi.org/10.5281/zenodo.24867020)
+
 Python reference implementation and reproducibility package for the paper
 
 > F. Awawdeh, *Enlarged interpolation bases for implicit–explicit dynamical low-rank integration of
@@ -105,7 +107,9 @@ largest cases the full-rank cost is extrapolated from a few steps, as stated in 
 
 ## Citation
 
-If you use this code, please cite the paper (see `CITATION.cff`).
+If you use this code, please cite the paper (see `CITATION.cff`) and the software archive:
+F. Awawdeh, *IMEX-GC: code and data*, Zenodo, 2026, https://doi.org/10.5281/zenodo.24867020
+(version 1.0.0, used in the paper: https://doi.org/10.5281/zenodo.24867021).
 
 ## License
 

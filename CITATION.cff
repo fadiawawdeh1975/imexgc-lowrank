@@ -4,6 +4,8 @@ title: "IMEX-GC: enlarged interpolation bases for implicit-explicit dynamical lo
 version: 1.0.0
 date-released: 2026-12-05
 license: MIT
+doi: 10.5281/zenodo.24867020
+repository-code: "https://github.com/fadiawawdeh1975/imexgc-lowrank"
 authors:
   - family-names: Awawdeh
     given-names: Fadi
